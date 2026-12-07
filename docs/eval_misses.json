@@ -1,0 +1,29 @@
+{
+  "bm25": {
+    "misses": [
+      "make a copy of an object where nested objects are copied as well instead of shared",
+      "delete an entire folder and everything inside it",
+      "go through every possible ordering of some items",
+      "find the full path of an executable by searching the PATH",
+      "ignore a particular exception inside a with block"
+    ]
+  },
+  "dense": {
+    "misses": [
+      "collections.namedtuple",
+      "os.path.splitext",
+      "delete an entire folder and everything inside it",
+      "remember results of a function so repeated calls with the same arguments are fast",
+      "go through every possible ordering of some items",
+      "ignore a particular exception inside a with block"
+    ]
+  },
+  "hybrid": {
+    "misses": [
+      "delete an entire folder and everything inside it",
+      "remember results of a function so repeated calls with the same arguments are fast",
+      "go through every possible ordering of some items",
+      "ignore a particular exception inside a with block"
+    ]
+  }
+}

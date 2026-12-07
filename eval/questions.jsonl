@@ -1,0 +1,43 @@
+{"id": "q01", "type": "exact", "question": "What does shutil.copytree do?", "gold": ["shutil.copytree"]}
+{"id": "q02", "type": "exact", "question": "How do I use heapq.nlargest?", "gold": ["heapq.nlargest"]}
+{"id": "q03", "type": "exact", "question": "Explain urllib.parse.urljoin", "gold": ["urllib.parse.urljoin"]}
+{"id": "q04", "type": "exact", "question": "statistics.fmean", "gold": ["statistics.fmean"]}
+{"id": "q05", "type": "exact", "question": "What is itertools.pairwise?", "gold": ["itertools.pairwise"]}
+{"id": "q06", "type": "exact", "question": "secrets.token_urlsafe usage", "gold": ["secrets.token_urlsafe"]}
+{"id": "q07", "type": "exact", "question": "textwrap.dedent behaviour", "gold": ["textwrap.dedent"]}
+{"id": "q08", "type": "exact", "question": "difflib.get_close_matches", "gold": ["difflib.get_close_matches"]}
+{"id": "q09", "type": "exact", "question": "When is subprocess.CalledProcessError raised?", "gold": ["subprocess.CalledProcessError"]}
+{"id": "q10", "type": "exact", "question": "collections.namedtuple", "gold": ["collections.namedtuple"]}
+{"id": "q11", "type": "exact", "question": "What does functools.lru_cache do?", "gold": ["functools.lru_cache"]}
+{"id": "q12", "type": "exact", "question": "contextlib.suppress", "gold": ["contextlib.suppress"]}
+{"id": "q13", "type": "exact", "question": "base64.urlsafe_b64encode", "gold": ["base64.urlsafe_b64encode"]}
+{"id": "q14", "type": "exact", "question": "os.path.splitext", "gold": ["os.path.splitext"]}
+{"id": "q15", "type": "exact", "question": "dataclasses.asdict", "gold": ["dataclasses.asdict"]}
+{"id": "q16", "type": "exact", "question": "fnmatchcase", "gold": ["fnmatch.fnmatchcase"]}
+{"id": "q17", "type": "exact", "question": "uuid.uuid1", "gold": ["uuid.uuid1"]}
+{"id": "q18", "type": "exact", "question": "glob.iglob", "gold": ["glob.iglob"]}
+{"id": "q19", "type": "paraphrase", "question": "split a pathname into the directory part and the file name part", "gold": ["os.path.split"]}
+{"id": "q20", "type": "paraphrase", "question": "make a copy of an object where nested objects are copied as well instead of shared", "gold": ["copy.deepcopy"]}
+{"id": "q21", "type": "paraphrase", "question": "return the most frequently occurring values when there can be several ties", "gold": ["statistics.multimode"]}
+{"id": "q22", "type": "paraphrase", "question": "run a command, return what it printed, and raise an error if the exit status is not zero", "gold": ["subprocess.check_output"]}
+{"id": "q23", "type": "paraphrase", "question": "remove the same leading spaces from every line of a multi-line string", "gold": ["textwrap.dedent"]}
+{"id": "q24", "type": "paraphrase", "question": "delete an entire folder and everything inside it", "gold": ["shutil.rmtree"]}
+{"id": "q25", "type": "paraphrase", "question": "turn a dictionary into a query string for a web address", "gold": ["urllib.parse.urlencode"]}
+{"id": "q26", "type": "paraphrase", "question": "generate a random string that is safe to put in a URL", "gold": ["secrets.token_urlsafe"]}
+{"id": "q27", "type": "paraphrase", "question": "remember results of a function so repeated calls with the same arguments are fast", "gold": ["functools.lru_cache"]}
+{"id": "q28", "type": "paraphrase", "question": "go through every possible ordering of some items", "gold": ["itertools.permutations"]}
+{"id": "q29", "type": "paraphrase", "question": "find the full path of an executable by searching the PATH", "gold": ["shutil.which"]}
+{"id": "q30", "type": "paraphrase", "question": "break a long line of text into lines no wider than a given width and return them as a list", "gold": ["textwrap.wrap"]}
+{"id": "q31", "type": "paraphrase", "question": "compute the slope and intercept of the best fit line", "gold": ["statistics.linear_regression"]}
+{"id": "q32", "type": "paraphrase", "question": "how many days are in a month and which weekday does it begin on", "gold": ["calendar.monthrange"]}
+{"id": "q33", "type": "paraphrase", "question": "automatically close something when leaving a with block", "gold": ["contextlib.closing"]}
+{"id": "q34", "type": "paraphrase", "question": "group consecutive equal items from a sequence", "gold": ["itertools.groupby"]}
+{"id": "q35", "type": "paraphrase", "question": "ignore a particular exception inside a with block", "gold": ["contextlib.suppress"]}
+{"id": "q36", "type": "paraphrase", "question": "show the changes between two lists of lines using plus and minus markers", "gold": ["difflib.unified_diff"]}
+{"id": "q37", "type": "mixed", "question": "replace matches with re.sub and also report how many replacements were made", "gold": ["re.subn"]}
+{"id": "q38", "type": "mixed", "question": "parse_qs versus parse_qsl: query string into a dict or a list", "gold": ["urllib.parse.parse_qs"]}
+{"id": "q39", "type": "mixed", "question": "the exception raised when a TimeoutExpired occurs while waiting for a child process", "gold": ["subprocess.TimeoutExpired"]}
+{"id": "q40", "type": "mixed", "question": "Counter: a dict subclass for counting hashable items", "gold": ["collections.Counter"]}
+{"id": "q41", "type": "mixed", "question": "ZipFile class to open, read and write zip archives", "gold": ["zipfile.ZipFile"]}
+{"id": "q42", "type": "mixed", "question": "what does glob.glob return for a wildcard pattern", "gold": ["glob.glob"]}
+{"id": "q43", "type": "mixed", "question": "Fraction class for rational numbers", "gold": ["fractions.Fraction"]}
