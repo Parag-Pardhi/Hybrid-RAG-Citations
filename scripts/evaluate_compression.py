@@ -16,7 +16,7 @@ from app.compress import compress, merge, render  # noqa: E402
 from app.retrievers import HybridIndex, load_corpus  # noqa: E402
 
 K = 5
-SETS = ("original", "detail")
+SETS = ("original", "detail", "held-out")
 DEFAULT = "Top 1 whole, opening + best 1 of the rest (default)"
 METHODS = {
     "No compression": lambda ix, q, ch: [(c.doc_id, [c.text]) for c in ch],
@@ -50,11 +50,13 @@ def table(questions, out):
     n = {s: sum(q["set"] == s for q in questions) for s in SETS}
     raw = out["No compression"]
     lines = [f"Context compression with hybrid retrieval, k={K}. Tokens: tiktoken cl100k_base.", ""]
-    lines += [f"| Method | Median tokens | Tokens saved | Answer kept, original ({n['original']}) | Answer kept, detail ({n['detail']}) |", "|---|---|---|---|---|"]
+    lines += ["| Method | Median tokens | Tokens saved | " + " | ".join(f"Answer kept, {s} ({n[s]})" for s in SETS) + " |", "|---" * (3 + len(SETS)) + "|"]
     for name, row in out.items():
         tokens = [t for s in SETS for t in row[s]["tokens"]]
         saved = 1 - sum(tokens) / sum(t for s in SETS for t in raw[s]["tokens"])
-        lines.append(f"| {name} | {statistics.median(tokens):.0f} | {saved:.0%} | {len(row['original']['kept'])} | {len(row['detail']['kept'])} |")
+        lines.append(f"| {name} | {statistics.median(tokens):.0f} | {saved:.0%} | " + " | ".join(str(len(row[s]["kept"])) for s in SETS) + " |")
+    fresh = 1 - sum(out[DEFAULT]["held-out"]["tokens"]) / sum(raw["held-out"]["tokens"])
+    lines += ["", f"Held-out questions only, default setting: {fresh:.0%} of tokens saved."]
     lost = sorted(set().union(*(raw[s]["kept"] - out[DEFAULT][s]["kept"] for s in SETS)))
     lines += ["", "Answers retrieved but lost by the default setting: " + (", ".join(f"{q['id']} ({q['question']})" for q in questions if q["id"] in lost) or "none") + "."]
     return "\n".join(lines)
